@@ -1,0 +1,341 @@
+{
+  "en": {
+    "app_name": "Files",
+    "no_file_manager": "No system file manager found",
+    "hub_tagline": "Direct access",
+    "hub_open_title": "Open storage",
+    "hub_open_sub": "Browse everything in the system Files app",
+    "hub_quick_access": "Quick access",
+    "hub_signature": "Designed by %1$s",
+    "hub_author": "Bienvenu",
+    "shortcut_download": "Download",
+    "shortcut_documents": "Documents",
+    "shortcut_dcim": "DCIM",
+    "shortcut_data": "Android/data"
+  },
+  "af": {
+    "app_name": "Lêers",
+    "no_file_manager": "Geen stelsellêerbestuurder gevind nie"
+  },
+  "am": {
+    "app_name": "ፋይሎች",
+    "no_file_manager": "የስርዓት ፋይል አስተዳዳሪ አልተገኘም"
+  },
+  "ar": {
+    "app_name": "الملفات",
+    "no_file_manager": "لم يتم العثور على مدير ملفات النظام"
+  },
+  "as": {
+    "app_name": "ফাইলসমূহ",
+    "no_file_manager": "ছিষ্টেম ফাইল মেনেজাৰ পোৱা নগ’ল"
+  },
+  "az": {
+    "app_name": "Fayllar",
+    "no_file_manager": "Sistem fayl meneceri tapılmadı"
+  },
+  "fil": {
+    "app_name": "Mga File",
+    "no_file_manager": "Walang nahanap na file manager ng system"
+  },
+  "sr-Latn": {
+    "app_name": "Datoteke",
+    "no_file_manager": "Sistemski upravljač datotekama nije pronađen"
+  },
+  "be": {
+    "app_name": "Файлы",
+    "no_file_manager": "Сістэмны файлавы менеджар не знойдзены"
+  },
+  "bg": {
+    "app_name": "Файлове",
+    "no_file_manager": "Не е намерен системен файлов мениджър"
+  },
+  "bn": {
+    "app_name": "ফাইল",
+    "no_file_manager": "সিস্টেম ফাইল ম্যানেজার পাওয়া যায়নি"
+  },
+  "bs": {
+    "app_name": "Datoteke",
+    "no_file_manager": "Sistemski upravitelj datoteka nije pronađen"
+  },
+  "ca": {
+    "app_name": "Fitxers",
+    "no_file_manager": "No s’ha trobat cap gestor de fitxers del sistema"
+  },
+  "cs": {
+    "app_name": "Soubory",
+    "no_file_manager": "Nebyl nalezen systémový správce souborů"
+  },
+  "da": {
+    "app_name": "Filer",
+    "no_file_manager": "Systemets filhåndtering blev ikke fundet"
+  },
+  "de": {
+    "app_name": "Dateien",
+    "no_file_manager": "Kein System-Dateimanager gefunden"
+  },
+  "el": {
+    "app_name": "Αρχεία",
+    "no_file_manager": "Δεν βρέθηκε διαχειριστής αρχείων συστήματος"
+  },
+  "es": {
+    "app_name": "Archivos",
+    "no_file_manager": "No se encontró el gestor de archivos del sistema"
+  },
+  "et": {
+    "app_name": "Failid",
+    "no_file_manager": "Süsteemi failihaldurit ei leitud"
+  },
+  "eu": {
+    "app_name": "Fitxategiak",
+    "no_file_manager": "Ez da sistemaren fitxategi-kudeatzailerik aurkitu"
+  },
+  "fa": {
+    "app_name": "فایل‌ها",
+    "no_file_manager": "مدیر فایل سیستم پیدا نشد"
+  },
+  "fi": {
+    "app_name": "Tiedostot",
+    "no_file_manager": "Järjestelmän tiedostonhallintaa ei löytynyt"
+  },
+  "fr-CA": {
+    "app_name": "Fichiers",
+    "no_file_manager": "Gestionnaire de fichiers système introuvable"
+  },
+  "fr": {
+    "app_name": "Fichiers",
+    "no_file_manager": "Gestionnaire de fichiers système introuvable",
+    "hub_tagline": "Accès direct",
+    "hub_open_title": "Ouvrir le stockage",
+    "hub_open_sub": "Tout parcourir dans l’app Fichiers du système",
+    "hub_quick_access": "Accès rapide",
+    "hub_signature": "Conçu par %1$s"
+  },
+  "ga": {
+    "app_name": "Comhaid",
+    "no_file_manager": "Níor aimsíodh bainisteoir comhad an chórais"
+  },
+  "gl": {
+    "app_name": "Ficheiros",
+    "no_file_manager": "Non se atopou o xestor de ficheiros do sistema"
+  },
+  "gu": {
+    "app_name": "ફાઇલો",
+    "no_file_manager": "સિસ્ટમ ફાઇલ મેનેજર મળ્યો નથી"
+  },
+  "he": {
+    "app_name": "קבצים",
+    "no_file_manager": "מנהל קבצי המערכת לא נמצא"
+  },
+  "hi": {
+    "app_name": "फ़ाइलें",
+    "no_file_manager": "सिस्टम फ़ाइल मैनेजर नहीं मिला"
+  },
+  "hr": {
+    "app_name": "Datoteke",
+    "no_file_manager": "Upravitelj datoteka sustava nije pronađen"
+  },
+  "hu": {
+    "app_name": "Fájlok",
+    "no_file_manager": "Nem található rendszerfájl-kezelő"
+  },
+  "hy": {
+    "app_name": "Ֆայլեր",
+    "no_file_manager": "Համակարգային ֆայլերի կառավարիչ չի գտնվել"
+  },
+  "id": {
+    "app_name": "File",
+    "no_file_manager": "Pengelola file sistem tidak ditemukan"
+  },
+  "is": {
+    "app_name": "Skrár",
+    "no_file_manager": "Kerfisskráastjóri fannst ekki"
+  },
+  "it": {
+    "app_name": "File",
+    "no_file_manager": "Gestore file di sistema non trovato"
+  },
+  "ja": {
+    "app_name": "ファイル",
+    "no_file_manager": "システムのファイル マネージャーが見つかりません"
+  },
+  "ka": {
+    "app_name": "ფაილები",
+    "no_file_manager": "სისტემის ფაილების მმართველი ვერ მოიძებნა"
+  },
+  "kk": {
+    "app_name": "Файлдар",
+    "no_file_manager": "Жүйелік файл менеджері табылмады"
+  },
+  "km": {
+    "app_name": "ឯកសារ",
+    "no_file_manager": "រក​មិន​ឃើញ​កម្មវិធី​គ្រប់គ្រង​ឯកសារ​របស់​ប្រព័ន្ធ​ទេ"
+  },
+  "kn": {
+    "app_name": "ಫೈಲ್‌ಗಳು",
+    "no_file_manager": "ಸಿಸ್ಟಮ್ ಫೈಲ್ ಮ್ಯಾನೇಜರ್ ಕಂಡುಬಂದಿಲ್ಲ"
+  },
+  "ko": {
+    "app_name": "파일",
+    "no_file_manager": "시스템 파일 관리자를 찾을 수 없습니다"
+  },
+  "ky": {
+    "app_name": "Файлдар",
+    "no_file_manager": "Тутумдук файл менеджери табылган жок"
+  },
+  "lo": {
+    "app_name": "ໄຟລ໌",
+    "no_file_manager": "ບໍ່ພົບຕົວຈັດການໄຟລ໌ຂອງລະບົບ"
+  },
+  "lt": {
+    "app_name": "Failai",
+    "no_file_manager": "Sistemos failų tvarkyklė nerasta"
+  },
+  "lv": {
+    "app_name": "Faili",
+    "no_file_manager": "Sistēmas failu pārvaldnieks nav atrasts"
+  },
+  "mk": {
+    "app_name": "Датотеки",
+    "no_file_manager": "Не е пронајден системски управувач со датотеки"
+  },
+  "ml": {
+    "app_name": "ഫയലുകൾ",
+    "no_file_manager": "സിസ്റ്റം ഫയൽ മാനേജർ കണ്ടെത്തിയില്ല"
+  },
+  "mn": {
+    "app_name": "Файлууд",
+    "no_file_manager": "Системийн файл менежер олдсонгүй"
+  },
+  "mr": {
+    "app_name": "फायली",
+    "no_file_manager": "सिस्टम फाइल व्यवस्थापक आढळला नाही"
+  },
+  "ms": {
+    "app_name": "Fail",
+    "no_file_manager": "Pengurus fail sistem tidak ditemui"
+  },
+  "my": {
+    "app_name": "ဖိုင်များ",
+    "no_file_manager": "စနစ် ဖိုင်မန်နေဂျာကို မတွေ့ပါ"
+  },
+  "nb": {
+    "app_name": "Filer",
+    "no_file_manager": "Fant ikke systemets filbehandler"
+  },
+  "ne": {
+    "app_name": "फाइलहरू",
+    "no_file_manager": "प्रणाली फाइल व्यवस्थापक फेला परेन"
+  },
+  "nl": {
+    "app_name": "Bestanden",
+    "no_file_manager": "Systeembestandsbeheer niet gevonden"
+  },
+  "or": {
+    "app_name": "ଫାଇଲ୍‌ଗୁଡ଼ିକ",
+    "no_file_manager": "ସିଷ୍ଟମ୍ ଫାଇଲ୍ ପରିଚାଳକ ମିଳିଲା ନାହିଁ"
+  },
+  "pa": {
+    "app_name": "ਫ਼ਾਈਲਾਂ",
+    "no_file_manager": "ਸਿਸਟਮ ਫ਼ਾਈਲ ਮੈਨੇਜਰ ਨਹੀਂ ਮਿਲਿਆ"
+  },
+  "pl": {
+    "app_name": "Pliki",
+    "no_file_manager": "Nie znaleziono systemowego menedżera plików"
+  },
+  "pt-BR": {
+    "app_name": "Arquivos",
+    "no_file_manager": "Gerenciador de arquivos do sistema não encontrado"
+  },
+  "pt-PT": {
+    "app_name": "Ficheiros",
+    "no_file_manager": "Gestor de ficheiros do sistema não encontrado"
+  },
+  "ro": {
+    "app_name": "Fișiere",
+    "no_file_manager": "Managerul de fișiere al sistemului nu a fost găsit"
+  },
+  "ru": {
+    "app_name": "Файлы",
+    "no_file_manager": "Системный файловый менеджер не найден"
+  },
+  "si": {
+    "app_name": "ගොනු",
+    "no_file_manager": "පද්ධති ගොනු කළමනාකරු හමු නොවීය"
+  },
+  "sk": {
+    "app_name": "Súbory",
+    "no_file_manager": "Systémový správca súborov sa nenašiel"
+  },
+  "sl": {
+    "app_name": "Datoteke",
+    "no_file_manager": "Sistemski upravljalnik datotek ni bil najden"
+  },
+  "sq": {
+    "app_name": "Skedarët",
+    "no_file_manager": "Menaxheri i skedarëve të sistemit nuk u gjet"
+  },
+  "sr": {
+    "app_name": "Датотеке",
+    "no_file_manager": "Системски управљач датотекама није пронађен"
+  },
+  "sv": {
+    "app_name": "Filer",
+    "no_file_manager": "Systemets filhanterare hittades inte"
+  },
+  "sw": {
+    "app_name": "Faili",
+    "no_file_manager": "Kidhibiti faili cha mfumo hakijapatikana"
+  },
+  "ta": {
+    "app_name": "கோப்புகள்",
+    "no_file_manager": "கணினி கோப்பு மேலாளர் கிடைக்கவில்லை"
+  },
+  "te": {
+    "app_name": "ఫైళ్లు",
+    "no_file_manager": "సిస్టమ్ ఫైల్ మేనేజర్ కనుగొనబడలేదు"
+  },
+  "th": {
+    "app_name": "ไฟล์",
+    "no_file_manager": "ไม่พบตัวจัดการไฟล์ของระบบ"
+  },
+  "tr": {
+    "app_name": "Dosyalar",
+    "no_file_manager": "Sistem dosya yöneticisi bulunamadı"
+  },
+  "uk": {
+    "app_name": "Файли",
+    "no_file_manager": "Системний файловий менеджер не знайдено"
+  },
+  "ur": {
+    "app_name": "فائلیں",
+    "no_file_manager": "سسٹم فائل مینیجر نہیں ملا"
+  },
+  "uz": {
+    "app_name": "Fayllar",
+    "no_file_manager": "Tizim fayl menejeri topilmadi"
+  },
+  "vi": {
+    "app_name": "Tệp",
+    "no_file_manager": "Không tìm thấy trình quản lý tệp hệ thống"
+  },
+  "zh-CN": {
+    "app_name": "文件",
+    "no_file_manager": "没有找到系统文件管理器"
+  },
+  "zh-HK": {
+    "app_name": "檔案",
+    "no_file_manager": "找不到系統檔案管理員"
+  },
+  "zh-TW": {
+    "app_name": "檔案",
+    "no_file_manager": "找不到系統檔案管理員"
+  },
+  "zh": {
+    "app_name": "文件",
+    "no_file_manager": "没有找到系统文件管理器"
+  },
+  "zu": {
+    "app_name": "Amafayela",
+    "no_file_manager": "Isiphathi samafayela sesistimu asitholakalanga"
+  }
+}

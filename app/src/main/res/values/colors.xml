@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <!-- Palette inspirée du thème verre glacé : fond pétrole profond et accent menthe néon. -->
-    <color name="brand_start">#06292B</color>
-    <color name="brand_end">#6FFFF0</color>
-</resources>

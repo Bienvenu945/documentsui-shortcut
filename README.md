@@ -1,76 +1,34 @@
-# DocumentsUI Shortcut
+# FOLDA
 
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
+**FOLDA** is a fast, private, offline-ready local file launcher and explorer built with React, Vite, TypeScript, and Tailwind CSS.
 
-DocumentsUI Shortcut is a tiny Android launcher that opens the system Files / DocumentsUI app.
-
-It is only a shortcut. It does not request any permission, read files, access the network, keep a background service running, or implement a file manager of its own.
+Everything runs 100% locally in the browser with no account and no server uploads.
 
 ## Features
 
-- Opens Android's built-in Files / DocumentsUI app, preferring browser mode over file picker mode.
-- Long-press shortcuts to **Download**, **Documents**, **DCIM** and **Android/data**. If the device's DocumentsUI cannot open a folder directly, it falls back to the storage root.
-- Quick Settings tile (the system binds it only while the panel is open).
-- Original vector icon with Android 13+ themed icon support.
-- Requires Android 8.0 or later. Application ID: `com.documentsui.shortcut`
+- **Minimalist workspace**: Sober dark charcoal interface designed for desktop and mobile touch ergonomics.
+- **Built-in file explorer**: Browse local folders via the File System Access API (`showDirectoryPicker`), `<input type="file" webkitdirectory>`, or drag-and-drop.
+- **Quick preview**: Inline preview for images (with zoom), PDF, audio, video, and text/code files, plus metadata readout.
+- **Instant search, sort & filters**: Filter by category (`Images`, `Documents`, `Media`, `Code`, `Archives`, `Other`), search by name or path, sort by name/size/date/type, and switch between list and grid views.
+- **Local actions**: Copy filename, copy path, copy text content, download individually, share via Web Share API, and export selected files or entire folders as a client-side **ZIP** archive.
+- **Custom shortcuts & recent folders**: Pin default system shortcuts (`Download`, `Documents`, `DCIM`, `Android/data`) and custom local directories saved via `localStorage` and `IndexedDB`.
+- **81 languages**: Searchable manual language picker with native names, automatic detection, and RTL layout support.
+- **Installable offline PWA**: Configured with `vite-plugin-pwa`, standalone icons (`192`, `512`, padded `maskable`, and `apple-touch-icon`), in-app install button (with iOS Safari instructions), and offline status indicator.
 
-## Android/data and Android/obb
-
-Android 11 and later restrict ordinary apps from accessing `Android/data` and `Android/obb` through the system file picker. This app only launches the system DocumentsUI app; whether those directories are visible depends on Android and the device vendor's DocumentsUI implementation.
-
-## Customize
-
-- **App name:** `app/src/main/res/values/strings.xml` (`app_name`, plus the translations in `values-xx/`).
-- **Colors:** `app/src/main/res/values/colors.xml` (`brand_start`, `brand_end`) restyles the icon and shortcut icons.
-- **Shortcut folders:** edit `app/src/main/res/xml/shortcuts.xml` and the `FOLDERS` whitelist in `MainActivity.java`. Launchers usually show 4 static shortcuts.
-
-## Build
-
-Requirements:
-
-- JDK 17
-- Android SDK with platform 36 (set `ANDROID_HOME`, or `sdk.dir` in `local.properties`)
-- Internet access on the first build (Gradle 8.14 and the Android Gradle Plugin are downloaded)
+## Development
 
 ```bash
-chmod +x gradlew          # Linux / macOS, if needed
-./gradlew assembleDebug   # installable debug APK
-./gradlew assembleRelease # unsigned release APK
+npm install
+npm run dev
 ```
 
-On Windows use `.\gradlew.bat` instead of `./gradlew`.
-
-### Build online (no local setup)
-
-Push this project to a GitHub repository (files at the repository root). The workflow in `.github/workflows/build.yml` builds the debug APK on GitHub's servers: open the **Actions** tab, pick the latest run (or start it with **Run workflow**) and download the `DocumentsUI-Shortcut-debug` artifact.
-
-Outputs:
-
-```text
-app/build/outputs/apk/debug/app-debug.apk
-app/build/outputs/apk/release/app-release-unsigned.apk
-```
-
-Sign the release APK with your own key:
+Build and type-check:
 
 ```bash
-zipalign -p 4 app-release-unsigned.apk aligned.apk
-apksigner sign --ks my-key.jks aligned.apk
+npm run lint
+npm run build
 ```
-
-## Release
-
-Use your own signing key for GitHub releases or F-Droid builds. Do not commit `keystore/`, `local.properties`, `build/`, generated APKs, or signing artifacts.
-
-```bash
-git tag v1.1.0
-git push origin main --tags
-```
-
-## Icon
-
-The icon, shortcut icons and tile icon are original vector drawables. See [NOTICE](NOTICE) for the history of the previous AOSP-derived icon.
 
 ## License
 
-This project is licensed under the [Apache License 2.0](LICENSE).
+Licensed under the [Apache License 2.0](LICENSE).
